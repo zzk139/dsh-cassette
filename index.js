@@ -35,7 +35,7 @@
 
 import { homedir } from 'node:os'
 import { isAbsolute, join } from 'node:path'
-import { createRecorder } from './lib/recorder.js'
+import { createRecorder } from './recorder.js'
 
 export const name = 'cassette'
 

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cassette recorder",
+    "description": "Records a run's model responses and tool outcomes to a tape, then replays that tape deterministically: no network, no tool execution, no cost.",
+    "detail": "DETAIL.md"
+  }
+}

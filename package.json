@@ -15,29 +15,32 @@
     "debugging"
   ],
   "bin": {
-    "cassette": "./bin/cassette.js"
+    "cassette": "./cassette.js"
   },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
-    "./locale/*.json": "./locale/*.json",
+    "./locale/*.json": "./locale-*.json",
     "./icon": "./icon.svg"
   },
   "files": [
     "index.js",
     "client.js",
-    "bin",
-    "lib",
+    "cassette.js",
+    "tape.js",
+    "recorder.js",
+    "verify.js",
+    "diff.js",
     "cordis.patch.yml",
-    "locale/*.json",
-    "docs/DETAIL.md",
+    "locale-*.json",
+    "DETAIL.md",
     "icon.svg",
     "README.md",
     "CHANGELOG.md",
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test test/recorder.test.mjs test/verify-diff.test.mjs"
+    "test": "node --test test-recorder.test.mjs test-verify-diff.test.mjs"
   },
   "dsh": {
     "bundle": {
