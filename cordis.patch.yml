@@ -1,0 +1,9 @@
+# dsh-cassette bundle layer.
+#
+# One row, no configuration: the recorder stays inert until its control tool
+# starts a tape, so an installed-but-unused cassette costs nothing. Tune the
+# row in your profile's cordis.patch.yml to change `dir`, `includePayloads`,
+# `autoRecord`, or `onMiss`.
+- insert:
+    - id: cassette
+      name: 'dsh-cassette'
